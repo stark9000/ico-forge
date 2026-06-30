@@ -21,13 +21,6 @@ A lightweight Java 8 Swing tool for creating and inspecting Windows `.ico` files
 
 ---
 
-## Screenshots
-
-> _Add a screenshot of each tab here, e.g._
-> `docs/converter-tab.png` · `docs/viewer-tab.png`
-
----
-
 ## Requirements
 
 - Java 8 or later (JRE is enough to run; JDK to compile).
