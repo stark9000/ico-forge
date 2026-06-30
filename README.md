@@ -91,4 +91,4 @@ Everything lives in one file by design, organized into clearly separated section
 
 ## License
 
-_Add a license of your choice (MIT is a common pick for small utilities like this)._
+MIT — free to use, modify, and distribute, including commercially. See the LICENSE file for the full text.
